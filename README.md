@@ -17,4 +17,5 @@ Here are some ideas to get you started:
 
 ![laser kiwi flag](Fire_the_Lazer.svg.webp)
 
+- 🔭 I’m currently working on well-being and basic rights of myself and my whānau.
 - 📫 How to reach me: roofers.stitch.7y@icloud.com
